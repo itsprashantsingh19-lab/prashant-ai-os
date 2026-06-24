@@ -1,0 +1,67 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "YOUR_PROVIDER/YOUR_MODEL"
+      },
+      "workspace": "C:\\Users\\YOU\\.openclaw\\workspace"
+    }
+  },
+  "gateway": {
+    "mode": "local"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "nvidia": {
+        "baseUrl": "https://integrate.api.nvidia.com/v1",
+        "apiKey": "REPLACE_WITH_YOUR_NVIDIA_API_KEY",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "deepseek-ai/deepseek-v4-flash",
+            "name": "DeepSeek V4 Flash",
+            "reasoning": true,
+            "input": ["text"],
+            "contextWindow": 128000,
+            "maxTokens": 8192
+          },
+          {
+            "id": "deepseek-ai/deepseek-v4-pro",
+            "name": "DeepSeek V4 Pro",
+            "reasoning": true,
+            "input": ["text"],
+            "contextWindow": 128000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "telegram": {
+        "enabled": true
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "botToken": "REPLACE_WITH_YOUR_TELEGRAM_BOT_TOKEN"
+    }
+  },
+  "commands": {
+    "ownerAllowFrom": ["telegram:YOUR_TELEGRAM_USER_ID"]
+  },
+  "tools": {
+    "web": {
+      "search": {
+        "enabled": true,
+        "maxResults": 5,
+        "timeoutSeconds": 30,
+        "cacheTtlMinutes": 15
+      }
+    }
+  }
+}

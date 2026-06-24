@@ -1,0 +1,28 @@
+# Secrets & credentials
+.env
+.env.local
+openclaw.json
+config/openclaw.json
+**/bot-token*
+**/gateway.cmd
+**/*.credential
+**/tokens/*
+!config/openclaw.template.json
+
+# OpenClaw runtime artifacts
+**/ingress-spool-*/
+**/sessions/
+**/cron/jobs.json
+**/telegram/
+**/.openclaw/
+
+# Logs
+*.log
+**/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
