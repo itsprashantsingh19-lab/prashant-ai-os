@@ -73,6 +73,8 @@ The agent personality and instructions are in the `config/` folder:
 | AEGIS | Security Overseer — Audit & monitoring | 📋 Planned |
 
 ## Directory Structure
+<img width="842" height="685" alt="Screenshot 2026-07-05 at 9 43 05 PM" src="https://github.com/user-attachments/assets/895aac18-2834-42d9-9df4-8dfcf8bd141e" />
+
 
 ```
 ~/.prashant_ai/
